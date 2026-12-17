@@ -140,5 +140,9 @@
     ],
     "Data Connect Hub": [
         "red-hat-data-services/data-connect-hub"
+    ],
+    "AI Metering Service": [
+        "opendatahub-io/ai-metering-service",
+        "red-hat-data-services/ai-metering-service"
     ]
 }
